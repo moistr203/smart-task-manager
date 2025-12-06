@@ -1,22 +1,6 @@
-# Maven target folder
 target/
-
-# SQLite database files
-*.db
-*.sqlite
-*.sqlite3
-
-# Java & IDE junk
-*.class
+out/
 *.log
-*.jar
-
-# VS Code
-.vscode/
-
-# IntelliJ IDEA
 .idea/
+.vscode/
 *.iml
-
-# macOS
-.DS_Store
